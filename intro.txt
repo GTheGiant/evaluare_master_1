@@ -1,1 +1,2 @@
 "Introducere: proiect CI/CD simplu." 
+"Linie noua pe develop" 
